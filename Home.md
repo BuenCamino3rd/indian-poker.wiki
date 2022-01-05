@@ -1,7 +1,11 @@
-Welcome to the indian-poker wiki!
+Welcome to the Buen-Camino wiki!
 
-# Indian Poker
-...
+# [기업소통](https://www.notion.so/3-732da0da43534a9ab2e6eff066252276)
 
-## function
-- 
+## 요구사항 분석 명세서
+
+## Wireframe
+
+### Usecase
+
+### Storyboard
